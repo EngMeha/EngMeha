@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Glen</h1>
 
-<!--
-**EngMeha/EngMeha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+C# / ASP.NET Developer • Backend & Fullstack Engineer
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building APIs, integrations and web applications with ASP.NET Core & React
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 💻 C# / ASP.NET Core developer
+- ⚛️ Working with React + TypeScript
+- 🐳 Docker, CI/CD, GitLab
+- 🗄️ PostgreSQL, Entity Framework Core
+- 🔐 Authentication, REST APIs, integrations
+- 📦 Building reusable libraries & templates
+
+---
+
+## 🛠 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,docker,postgres,redis,git,nginx,rabbitmq" />
+</p>
+
+---
+
+## 🎯 Current Focus
+
+- ASP.NET Core APIs & microservices
+- CI/CD and Docker infrastructure
+- Clean Architecture & reusable templates
+- Building .NET libraries
+
+---
+
+## 📌 Featured Projects
+
+### [WebApi.Template](https://github.com/EngMeha/WebApi.Template)
+Clean Architecture template for ASP.NET Core Web API with JWT, EF Core, Swagger and best practices.
+
+## 📫 Contact
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/EngMeha)

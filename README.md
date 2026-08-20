@@ -24,7 +24,7 @@ Building APIs, integrations and web applications with ASP.NET Core & React
 ## 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,docker,postgres,redis,git,nginx,rabbitmq" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,docker,postgres,redis,git,nginx,rabbitmq,react,ts,js" />
 </p>
 
 ---
